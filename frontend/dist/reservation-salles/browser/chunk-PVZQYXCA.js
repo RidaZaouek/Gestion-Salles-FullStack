@@ -1,0 +1,1 @@
+import{Z as i}from"./chunk-E55YYDYT.js";var p=(()=>{class e{transform(t){return t?Array.isArray(t)?t:typeof t=="string"?t.split(",").map(r=>r.trim()).filter(r=>r.length>0):[]:[]}static{this.\u0275fac=function(r){return new(r||e)}}static{this.\u0275pipe=i({name:"equipements",type:e,pure:!0,standalone:!0})}}return e})();export{p as a};
